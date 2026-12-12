@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#16130f">
+  <title>Dhundli Zameen — Wabi-Sabi Apparel</title>
+  <meta name="description" content="Dhundli Zameen — wabi-sabi apparel. Waste textile transformed into wearable art. Karachi · Lahore · Islamabad.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Instrument+Sans:wght@400;500;600&family=Noto+Nastaliq+Urdu:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- ============ PRELOADER ============ -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__inner">
+      <p class="loader__ur" lang="ur" dir="rtl">ڈھندلی زمین</p>
+      <p class="loader__en"><span>D</span><span>H</span><span>U</span><span>N</span><span>D</span><span>L</span><span>I</span><span class="sp"></span><span>Z</span><span>A</span><span>M</span><span>E</span><span>E</span><span>N</span></p>
+      <div class="loader__line"><span></span></div>
+      <p class="loader__tag">Too much perfection is a mistake</p>
+    </div>
+  </div>
+
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <!-- ============ ANNOUNCEMENT ============ -->
+  <div class="announce" role="note">
+    <div class="announce__track">
+      <span>Every piece is made to order</span><i>✦</i>
+      <span>Waste textile, turned into wearable art</span><i>✦</i>
+      <span>Karachi · Lahore · Islamabad</span><i>✦</i>
+      <span>Every piece is made to order</span><i>✦</i>
+      <span>Waste textile, turned into wearable art</span><i>✦</i>
+      <span>Karachi · Lahore · Islamabad</span><i>✦</i>
+    </div>
+  </div>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <button class="nav__burger" id="menuOpen" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span><span></span>
+      </button>
+
+      <a href="#top" class="logo" aria-label="Dhundli Zameen, home">
+        <span class="logo__en">Dhundli Zameen</span>
+        <span class="logo__ur" lang="ur" dir="rtl">ڈھندلی زمین</span>
+      </a>
+
+      <nav class="nav__links" aria-label="Primary">
+        <a href="#top" data-nav>Home</a>
+        <a href="#collections" data-nav>Collections</a>
+        <a href="#new" data-nav>New Arrivals</a>
+        <a href="#story" data-nav>About Us</a>
+        <a href="#contact" data-nav>Contact</a>
+      </nav>
+
+      <div class="nav__icons">
+        <button class="icon-btn" id="searchOpen" aria-label="Search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
+        </button>
+        <button class="icon-btn" id="cartOpen" aria-label="Shopping bag">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 12.2a1 1 0 0 1-1 .8H7.2a1 1 0 0 1-1-.8L5 8Z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
+          <span class="bag-count" id="bagCount" aria-live="polite">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <div class="mobile-menu__top">
+      <span class="mobile-menu__brand">Dhundli Zameen</span>
+      <button class="mobile-menu__close" id="menuClose" aria-label="Close menu"><span></span><span></span></button>
+    </div>
+    <nav aria-label="Mobile">
+      <a href="#top"><small>01</small>Home</a>
+      <a href="#collections"><small>02</small>Collections</a>
+      <a href="#new"><small>03</small>New Arrivals</a>
+      <a href="#story"><small>04</small>About Us</a>
+      <a href="#contact"><small>05</small>Contact</a>
+    </nav>
+    <div class="mobile-menu__foot">
+      <p lang="ur" dir="rtl" class="mobile-menu__ur">ڈھندلی زمین</p>
+      <a href="https://www.instagram.com/dhundlizameen/" target="_blank" rel="noopener">Instagram ↗</a>
+    </div>
+  </div>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top" aria-label="Introduction">
+      <div class="hero__slides" id="heroSlides">
+        <picture class="hero__slide is-active">
+          <source media="(max-width: 700px)" srcset="https://images.unsplash.com/photo-1796370960973-49fa18c90df1?auto=format&fit=crop&w=900&h=1500&crop=focalpoint&fp-x=0.55&fp-y=0.6&q=78">
+          <img src="https://images.unsplash.com/photo-1796370960973-49fa18c90df1?auto=format&fit=crop&w=2000&h=1300&crop=focalpoint&fp-x=0.5&fp-y=0.62&q=80" alt="A woman in a dark hand-printed outfit seated on worn stone steps in a sunlit plaster room" fetchpriority="high">
+        </picture>
+        <picture class="hero__slide">
+          <source media="(max-width: 700px)" srcset="https://images.unsplash.com/photo-1796370930388-e6b859e5e526?auto=format&fit=crop&w=900&h=1500&crop=focalpoint&fp-x=0.45&fp-y=0.5&q=78">
+          <img src="https://images.unsplash.com/photo-1796370930388-e6b859e5e526?auto=format&fit=crop&w=2000&h=1300&crop=focalpoint&fp-x=0.5&fp-y=0.38&q=80" alt="A woman in a black embroidered kurta against a weathered ochre wall" loading="lazy">
+        </picture>
+        <picture class="hero__slide">
+          <source media="(max-width: 700px)" srcset="https://images.unsplash.com/photo-1796370981279-ac8dd23a4575?auto=format&fit=crop&w=900&h=1500&crop=focalpoint&fp-x=0.55&fp-y=0.6&q=78">
+          <img src="https://images.unsplash.com/photo-1796370981279-ac8dd23a4575?auto=format&fit=crop&w=2000&h=1300&crop=focalpoint&fp-x=0.5&fp-y=0.62&q=80" alt="A woman in a printed outfit seated on a stone ledge beside a palm" loading="lazy">
+        </picture>
+      </div>
+      <div class="hero__veil"></div>
+
+      <div class="hero__content">
+        <p class="eyebrow eyebrow--light hero__eyebrow"><span class="rule"></span>Wabi-sabi apparel</p>
+        <h1 class="hero__title" aria-label="Made from what the world left behind.">
+          <span class="line"><span>Made from what</span></span>
+          <span class="line"><span>the world <em>left</em></span></span>
+          <span class="line"><span><em>behind.</em></span></span>
+        </h1>
+        <p class="hero__sub">Slow, made-to-order prêt — cut from rejected mill fabric, coloured with the earth, finished by hand.</p>
+        <div class="hero__ctas">
+          <a href="#collections" class="btn btn--light magnetic"><span>Shop the Collection</span></a>
+          <a href="#story" class="link-arrow link-arrow--light">Our story</a>
+        </div>
+      </div>
+
+      <div class="hero__aside">
+        <div class="hero__counter"><span id="heroNo">01</span><i></i><span>03</span></div>
+        <div class="hero__dots" id="heroDots">
+          <button aria-label="Show image 1" class="is-active"></button>
+          <button aria-label="Show image 2"></button>
+          <button aria-label="Show image 3"></button>
+        </div>
+      </div>
+      <a href="#intro" class="hero__scroll" aria-label="Scroll down"><span>Scroll</span><i></i></a>
+    </section>
+
+    <!-- ============ INTRO ============ -->
+    <section class="intro" id="intro">
+      <p class="intro__ur reveal" lang="ur" dir="rtl">ڈھندلی زمین</p>
+      <p class="intro__text" data-words>
+        <em>Dhundli Zameen</em> — murky earth. Clothes that keep the marks of the hands, the dye and the cloth they came from.
+      </p>
+      <div class="stitch reveal" aria-hidden="true"></div>
+    </section>
+
+    <!-- ============ CRAFT MARQUEE ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Hand block print</span><i>✦</i><span><em>Rilli appliqué</em></span><i>✦</i><span>Chikankari</span><i>✦</i><span><em>Natural dyes</em></span><i>✦</i><span>Made to order</span><i>✦</i><span><em>Zero waste</em></span><i>✦</i>
+        <span>Hand block print</span><i>✦</i><span><em>Rilli appliqué</em></span><i>✦</i><span>Chikankari</span><i>✦</i><span><em>Natural dyes</em></span><i>✦</i><span>Made to order</span><i>✦</i><span><em>Zero waste</em></span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- ============ FEATURED COLLECTIONS ============ -->
+    <section class="collections" id="collections" aria-labelledby="collectionsTitle">
+      <header class="section-head section-head--row">
+        <div>
+          <p class="eyebrow"><span class="rule"></span>The Collections</p>
+          <h2 id="collectionsTitle" class="section-title" data-split>Crafts the hand<br><em>remembers</em></h2>
+        </div>
+        <p class="section-head__aside reveal">Five quiet worlds, each rooted in a craft from Sindh and beyond — tap one to see its pieces.</p>
+      </header>
+
+      <div class="coll-grid" id="collGrid">
+        <a href="#new" class="coll coll--tall" data-collection="Block Print">
+          <div class="coll__img img-reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1745313452052-0e4e341f326c?auto=format&fit=crop&w=900&h=1250&q=80" alt="Woman in an ivory kurta hand block-printed with rose motifs"></div>
+          <div class="coll__cap"><span class="coll__no">01 / 05</span><h3>Hand Block Prints</h3><p>Carved-wood impressions, pressed by hand</p><span class="link-arrow link-arrow--light">Explore</span></div>
+        </a>
+        <a href="#new" class="coll" data-collection="Chikankari">
+          <div class="coll__img img-reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1708534419572-6e6614a53ca1?auto=format&fit=crop&w=900&h=1000&crop=focalpoint&fp-x=0.5&fp-y=0.45&q=80" alt="Woman seated outdoors in a deep maroon kurta with white thread embroidery"></div>
+          <div class="coll__cap"><span class="coll__no">02 / 05</span><h3>Chikankari Revival</h3><p>Shadow-work threadwork, slowly stitched</p><span class="link-arrow link-arrow--light">Explore</span></div>
+        </a>
+        <a href="#new" class="coll" data-collection="Rilli &amp; Patchwork">
+          <div class="coll__img img-reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1778865576241-6739d4a6aa95?auto=format&fit=crop&w=900&h=1000&crop=focalpoint&fp-x=0.5&fp-y=0.3&q=80" alt="A patchwork jacket assembled from mismatched fabric squares"></div>
+          <div class="coll__cap"><span class="coll__no">03 / 05</span><h3>Rilli &amp; Patchwork</h3><p>Jackets and short shirts from rejected fabric</p><span class="link-arrow link-arrow--light">Explore</span></div>
+        </a>
+        <a href="#new" class="coll" data-collection="Men's Edition">
+          <div class="coll__img img-reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1734418038940-2e5ee6a1b478?auto=format&fit=crop&w=900&h=1000&crop=focalpoint&fp-x=0.5&fp-y=0.4&q=80" alt="Man seated in a white cotton kurta against a pale arched wall"></div>
+          <div class="coll__cap"><span class="coll__no">04 / 05</span><h3>Men&rsquo;s Edition</h3><p>Quiet kurtas in undyed and earth-dyed cloth</p><span class="link-arrow link-arrow--light">Explore</span></div>
+        </a>
+        <a href="#new" class="coll" data-collection="Limited Edition">
+          <div class="coll__img img-reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1796370930388-e6b859e5e526?auto=format&fit=crop&w=900&h=1000&crop=focalpoint&fp-x=0.45&fp-y=0.4&q=80" alt="Woman in a black embroidered kurta leaning against a weathered ochre wall"></div>
+          <div class="coll__cap"><span class="coll__no">05 / 05</span><h3>Limited Edition</h3><p>Small runs — once the cloth is gone, so is the piece</p><span class="link-arrow link-arrow--light">Explore</span></div>
+        </a>
+      </div>
+      <div class="swipe-hint" aria-hidden="true"><span>Swipe</span><i></i></div>
+    </section>
+
+    <!-- ============ NEW ARRIVALS ============ -->
+    <section class="arrivals" id="new" aria-labelledby="newTitle">
+      <header class="section-head section-head--row">
+        <div>
+          <p class="eyebrow"><span class="rule"></span>New Arrivals</p>
+          <h2 id="newTitle" class="section-title" data-split>Fresh from<br>the <em>workshop</em></h2>
+        </div>
+        <div class="filters" role="tablist" aria-label="Filter by collection" id="filters"></div>
+      </header>
+      <div class="products" id="products" aria-live="polite"></div>
+      <p class="note">Prices shown are indicative, for this concept only.</p>
+    </section>
+
+    <!-- ============ BRAND STORY ============ -->
+    <section class="story" id="story" aria-labelledby="storyTitle">
+      <div class="story__media">
+        <figure class="story__img story__img--main img-reveal" data-parallax="-6">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1544031089-3ebe8bf549b0?auto=format&fit=crop&w=1100&h=1350&crop=focalpoint&fp-x=0.35&fp-y=0.5&q=80" alt="An artisan pressing a carved block onto cotton fabric laid out on a long table">
+        </figure>
+        <figure class="story__img story__img--inset img-reveal" data-parallax="8">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1755408007655-9ac329cfa145?auto=format&fit=crop&w=700&h=800&q=80" alt="Carved wooden printing blocks with floral and paisley patterns">
+        </figure>
+        <p class="story__stamp" aria-hidden="true">
+          <svg viewBox="0 0 200 200"><defs><path id="circ" d="M100,100 m-74,0 a74,74 0 1,1 148,0 a74,74 0 1,1 -148,0"/></defs><text><textPath href="#circ">MADE BY HAND · MADE TO ORDER · MADE TO LAST · </textPath></text></svg>
+          <span>DZ</span>
+        </p>
+      </div>
+      <div class="story__text">
+        <p class="eyebrow"><span class="rule"></span>About Dhundli Zameen</p>
+        <h2 id="storyTitle" class="section-title" data-split>Waste textile,<br>turned into<br><em>wearable art.</em></h2>
+        <div class="story__body reveal">
+          <p class="lead">The name means <em>murky earth</em> — and the clothes carry that same honesty. Fabric that mills set aside as rejected is given a second life as kurtis, jackets and short shirts.</p>
+          <p>In the workshop in Bhit Shah, Sindh, cloth is block-printed and coloured with vegetable, spice and food dyes. Old crafts — rilli appliqué, chikankari — are kept alive by the artisans who practise them.</p>
+          <p>Nothing is rushed. Every piece is made to order, and a single garment can take fifteen to twenty days to develop before it is ever stitched.</p>
+        </div>
+        <div class="story__facts reveal">
+          <div><strong>15–20</strong><span>days to develop<br>a single piece</span></div>
+          <div><strong>100%</strong><span>made to order,<br>by hand</span></div>
+          <div><strong>3</strong><span>cities —<br>Karachi · Lahore · Islamabad</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CAMPAIGN / EDITORIAL ============ -->
+    <section class="campaign" id="campaign" aria-labelledby="campaignTitle">
+      <figure class="campaign__bg">
+        <img loading="lazy" src="https://images.unsplash.com/photo-1748327219221-8c56726d6f75?auto=format&fit=crop&w=2200&q=80" alt="In low light, a hand presses a printing block onto a length of cloth">
+      </figure>
+      <div class="campaign__veil"></div>
+      <div class="campaign__grid">
+        <div class="campaign__meta" aria-hidden="true">
+          <span>The Edit</span><span>Vol. 01</span><span>Wabi-sabi</span>
+        </div>
+        <div class="campaign__text">
+          <p class="eyebrow eyebrow--light"><span class="rule"></span>The house belief</p>
+          <h2 id="campaignTitle" class="campaign__title" data-split>Too much<br>perfection is<br>a <em>mistake.</em></h2>
+          <p class="campaign__body reveal">An uneven block impression. Dye that settles where it chooses. A seam that shows the hand that sewed it. We leave these marks in — on purpose.</p>
+          <a href="#new" class="btn btn--light magnetic reveal" data-collection-link="All"><span>Discover the edit</span></a>
+        </div>
+        <figure class="campaign__inset img-reveal img-reveal--dark" data-parallax="-10">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1677537946961-7b1ffd75d959?auto=format&fit=crop&w=700&h=900&q=80" alt="A woman in a rust-coloured gathered dress against a dark painterly backdrop">
+          <figcaption>Rust, from the earth up.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ WHY DHUNDLI ZAMEEN ============ -->
+    <section class="why" aria-labelledby="whyTitle">
+      <header class="section-head section-head--center">
+        <p class="eyebrow"><span class="rule"></span>Why Dhundli Zameen<span class="rule"></span></p>
+        <h2 id="whyTitle" class="section-title" data-split>Slow by <em>design</em></h2>
+      </header>
+      <ol class="why__list">
+        <li class="reveal">
+          <span class="why__no">01</span>
+          <svg class="why__icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 34c6-2 8-10 16-10s10 8 16 10"/><path d="M8 26c6-2 8-10 16-10s10 8 16 10" stroke-dasharray="2.5 3"/><circle cx="24" cy="24" r="21"/></svg>
+          <h3>Waste into wearable art</h3>
+          <p>Rejected mill fabric that would otherwise be thrown away becomes clothing meant to be worn for years.</p>
+        </li>
+        <li class="reveal">
+          <span class="why__no">02</span>
+          <svg class="why__icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 6c7 10 12 16 12 23a12 12 0 0 1-24 0c0-7 5-13 12-23Z"/><path d="M19 30a5 5 0 0 0 5 5"/></svg>
+          <h3>Coloured by the earth</h3>
+          <p>Vegetable, spice and food dyes — each batch settles a little differently, and that is the point.</p>
+        </li>
+        <li class="reveal">
+          <span class="why__no">03</span>
+          <svg class="why__icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M10 38 38 10"/><circle cx="36" cy="12" r="3"/><path d="M8 20c4 0 4 4 8 4s4-4 8-4 4 4 8 4 4-4 8-4" stroke-dasharray="3 3"/></svg>
+          <h3>Made to order</h3>
+          <p>Nothing sits in a warehouse. Your piece is developed and stitched after you choose it.</p>
+        </li>
+        <li class="reveal">
+          <span class="why__no">04</span>
+          <svg class="why__icon" viewBox="0 0 48 48" aria-hidden="true"><rect x="9" y="9" width="30" height="30" rx="2"/><path d="M24 14c3 4 6 6 10 10-4 4-7 6-10 10-3-4-6-6-10-10 4-4 7-6 10-10Z"/><circle cx="24" cy="24" r="2"/></svg>
+          <h3>Hands of Sindh</h3>
+          <p>Block printing, rilli appliqué and chikankari, carried on by artisan hands rather than machines.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ============ INSTAGRAM ============ -->
+    <section class="insta" aria-labelledby="instaTitle">
+      <header class="section-head section-head--row">
+        <div>
+          <p class="eyebrow"><span class="rule"></span>Follow the cloth</p>
+          <h2 id="instaTitle" class="section-title"><a href="https://www.instagram.com/dhundlizameen/" target="_blank" rel="noopener">@dhundli<em>zameen</em></a></h2>
+        </div>
+        <a href="https://www.instagram.com/dhundlizameen/" target="_blank" rel="noopener" class="btn btn--ghost magnetic"><span>Follow on Instagram</span></a>
+      </header>
+      <div class="insta__grid">
+        <a href="https://www.instagram.com/dhundlizameen/" target="_blank" rel="noopener" class="insta__item insta__item--big"><img loading="lazy" src="https://images.unsplash.com/photo-1796370981279-ac8dd23a4575?auto=format&fit=crop&w=900&h=900&crop=focalpoint&fp-x=0.55&fp-y=0.6&q=75" alt="Woman in a printed outfit seated in a plaster-walled room"></a>
+        <a href="https://www.instagram.com/dhundlizameen/" target="_blank" rel="noopener" class="insta__item"><img loading="lazy" src="https://images.unsplash.com/photo-1705248382836-3618e25706d0?auto=format&fit=crop&w=600&h=600&q=75" alt="Rolled lengths of indigo and green dyed cloth"></a>
+        <a href="https://www.instagram.com/dhundlizameen/" target="_blank" rel="noopener" class="insta__item"><img loading="lazy" src="https://images.unsplash.com/photo-1683660107856-cdad7a562d12?auto=format&fit=crop&w=600&h=600&crop=focalpoint&fp-x=0.5&fp-y=0.45&q=75" alt="A woman in a rust dress by a window in soft light"></a>
+        <a href="https://www.instagram.com/dhundlizameen/" target="_blank" rel="noopener" class="insta__item"><img loading="lazy" src="https://images.unsplash.com/photo-1761808070450-438147124f9b?auto=format&fit=crop&w=600&h=600&q=75" alt="A worker among indigo dyeing vats in a workshop"></a>
+        <a href="https://www.instagram.com/dhundlizameen/" target="_blank" rel="noopener" class="insta__item"><img loading="lazy" src="https://images.unsplash.com/photo-1775669954897-8ed90ca9f0fa?auto=format&fit=crop&w=600&h=600&q=75" alt="Bundled fabric scraps resting on undyed cotton"></a>
+      </div>
+    </section>
+
+    <!-- ============ NEWSLETTER ============ -->
+    <section class="letter" aria-labelledby="letterTitle">
+      <div class="letter__inner reveal">
+        <p class="eyebrow"><span class="rule"></span>Letters from the workshop<span class="rule"></span></p>
+        <h2 id="letterTitle" class="section-title">Be first to know when<br>the next cloth <em>arrives.</em></h2>
+        <p class="letter__sub">Limited runs, new crafts and the occasional story from the dye vats. No noise.</p>
+        <form class="letter__form" id="newsletter" novalidate>
+          <label for="email" class="sr-only">Email address</label>
+          <input type="email" id="email" name="email" placeholder="Your email address" autocomplete="email" inputmode="email" required>
+          <button type="submit" class="btn btn--dark"><span>Subscribe</span></button>
+        </form>
+        <p class="letter__msg" id="newsletterMsg" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer" id="contact">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <p class="footer__logo">Dhundli Zameen</p>
+        <p class="footer__ur" lang="ur" dir="rtl">ڈھندلی زمین</p>
+        <p class="footer__desc">Wabi-sabi apparel. Waste textile, transformed into wearable art — made to order, by hand.</p>
+      </div>
+      <div class="footer__col">
+        <h4>Explore</h4>
+        <a href="#top">Home</a>
+        <a href="#collections">Collections</a>
+        <a href="#new">New Arrivals</a>
+        <a href="#story">About Us</a>
+      </div>
+      <div class="footer__col">
+        <h4>Contact</h4>
+        <p>Email — <span class="ph">to be confirmed</span></p>
+        <p>WhatsApp — <span class="ph">+92 3XX XXX XXXX</span></p>
+        <p>Karachi · Lahore · Islamabad</p>
+      </div>
+      <div class="footer__col">
+        <h4>Follow</h4>
+        <a href="https://www.instagram.com/dhundlizameen/" target="_blank" rel="noopener">Instagram ↗</a>
+      </div>
+    </div>
+    <div class="footer__word" aria-hidden="true"><span>Dhundli Zameen</span></div>
+    <div class="footer__bottom">
+      <p>© <span id="year">2026</span> Dhundli Zameen. All rights reserved.</p>
+      <p>Concept prototype · imagery is placeholder until brand photography is supplied</p>
+      <a href="#top" class="to-top" aria-label="Back to top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- ============ OVERLAYS ============ -->
+  <div class="scrim" id="scrim" hidden></div>
+
+  <div class="search" id="search" role="dialog" aria-modal="true" aria-label="Search" hidden>
+    <div class="search__bar">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
+      <input type="search" id="searchInput" placeholder="Search kurtas, block print, indigo…" autocomplete="off" enterkeyhint="search">
+      <button class="icon-btn" id="searchClose" aria-label="Close search"><span class="x"></span></button>
+    </div>
+    <div class="search__hints" id="searchHints">
+      <span>Try</span>
+      <button data-q="block print">Block print</button>
+      <button data-q="chikankari">Chikankari</button>
+      <button data-q="indigo">Indigo</button>
+      <button data-q="men">Men</button>
+      <button data-q="jacket">Jacket</button>
+    </div>
+    <div class="search__results" id="searchResults"></div>
+  </div>
+
+  <aside class="cart" id="cart" aria-label="Shopping bag" aria-hidden="true">
+    <div class="cart__head">
+      <h3>Your Bag <sup id="cartCountHead">0</sup></h3>
+      <button class="icon-btn" id="cartClose" aria-label="Close bag"><span class="x"></span></button>
+    </div>
+    <div class="cart__items" id="cartItems"></div>
+    <div class="cart__foot">
+      <div class="cart__row"><span>Subtotal</span><strong id="cartTotal">PKR 0</strong></div>
+      <p class="cart__note">Made to order — you’ll receive a making timeline after checkout.</p>
+      <button class="btn btn--dark btn--block" id="checkout"><span>Checkout</span></button>
+    </div>
+  </aside>
+
+  <div class="qv" id="qv" role="dialog" aria-modal="true" aria-labelledby="qvTitle" hidden>
+    <div class="qv__handle" id="qvHandle" aria-hidden="true"><span></span></div>
+    <button class="icon-btn qv__close" id="qvClose" aria-label="Close"><span class="x"></span></button>
+    <div class="qv__img"><img id="qvImg" src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" alt=""></div>
+    <div class="qv__info">
+      <p class="eyebrow" id="qvColl"></p>
+      <h3 id="qvTitle"></h3>
+      <p class="qv__price" id="qvPrice"></p>
+      <p class="qv__desc" id="qvDesc"></p>
+      <p class="qv__label">Size</p>
+      <div class="sizes" id="qvSizes"></div>
+      <button class="btn btn--dark btn--block" id="qvAdd"><span>Add to Bag</span></button>
+      <p class="qv__fine">Made to order · natural variations in colour and print are part of each piece.</p>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
